@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.vercel/
+coverage/
+*.log
+*.map
+.DS_Store
+
+# Private certificates, keys, and local tool state
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.envrc
+
+# Local secrets and environment overrides
+.env
+.env.*
+server/.env
+!server/.env.example

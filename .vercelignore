@@ -1,0 +1,15 @@
+node_modules
+.git
+.agents
+.codex
+dist
+coverage
+*.log
+*.map
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+server/.env
